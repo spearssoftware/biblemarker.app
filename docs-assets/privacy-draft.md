@@ -1,15 +1,7 @@
 <!--
-DRAFT — redraft of src/pages/_privacy.md. Not live. Changes vs the live page:
-- Removed the iCloud Sync bullet (iCloud sync was removed from the app); replaced with account-based sync.
-- Added a new "Sync Accounts" section (section 4) describing the optional email + 8-digit code sign-in, what is stored on our servers (email address, synced study data, device names, hashed session tokens, storage-usage counters), and in-app Delete Account behavior (verified against the worker: deletes all synced blobs, sessions, devices, usage records, OTP codes, and the account row). Later sections renumbered (old 4-11 are now 5-12).
-- Corrected the ESV API key claim: keys are stored on-device, BUT if you sign in to sync, app settings — which include API keys — sync through our servers to your other devices (verified in the app: apiConfigs live in the synced `preferences` table; App.tsx even reloads keys after sync). The old "never transmitted to our servers" wording was no longer true.
-- Section 1.2: ASV is the bundled translation; NASB 2020/1995 are free in-app downloads served from our servers (biblemarker.app via Cloudflare); noted the download log (module name, timestamp, country — not tied to an account).
-- Sections 2, 5 (old 4): removed "we do not operate servers that receive or store user data" and qualified "we do not collect/transmit" claims with the optional sync exception; named Cloudflare (hosting and sign-in emails) as the processor.
-- Section 6 (old 5): added Delete Account and sign-out to Your Rights.
-- Sections 9-10 (old 8-9, CCPA/GDPR): updated to reflect that sync-account holders can exercise deletion via Delete Account or by contacting us.
-- Section 12 (old 11): noted NASB 1995 alongside NASB 2020, that NASB is licensed from The Lockman Foundation and downloaded from our servers, and that the bundled ASV is public domain.
-- No analytics/tracking claims were weakened: the app still has no analytics, no ads, no tracking, and works fully offline without an account.
-- Bumped "Last updated" to August 2026 (set the real date when publishing).
+DRAFT for BibleMarker 4.0. Not live, and not approved yet. To publish, copy everything below this
+comment over src/pages/_privacy.md, once Kevin has approved it and 4.0 is out.
+Starts from the live policy of November 2026 and replaces the August 2026 draft.
 -->
 
 ---
@@ -17,77 +9,82 @@ title: Privacy Policy
 description: Privacy Policy for BibleMarker.
 ---
 
-*Last updated: August 2026*
+*Last updated: December 2026*
 
 Kevin Spears ("we," "our," or "us") operates the BibleMarker application and website. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use BibleMarker.
+
+BibleMarker is local-first: your study data is stored on your device and the app works fully offline. Some features are optional and involve our servers — most importantly **account-based cloud sync**, which you must explicitly turn on by creating an account. This policy describes both the local-only experience and what changes when you use those optional features.
 
 ## 1. Information We Collect
 
 ### 1.1 Information You Provide
 
-BibleMarker operates primarily offline and stores data locally on your device. No account is required to use the app. We may collect the following information:
-
-- **User Content:** All annotations, highlights, notes, keywords, studies, and other content you create in the app are stored locally on your device using SQLite. If you sign in to the optional sync feature, this content is also stored on our servers so it can be synchronized across your devices (see Section 4).
-- **Email Address (optional):** If you create a sync account, we collect the email address you sign in with. We use it only to send sign-in codes and to identify your account. We do not use it for marketing.
-- **ESV API Key:** If you choose to use the ESV translation, you must provide your own API key obtained directly from Crossway. Kevin Spears does not provide API keys. Your ESV API key is stored on your device. If you sign in to sync, your app settings — which include any API keys you have entered — are included in the data synchronized through our servers to your other devices. We do not use your API keys for any purpose other than storing and syncing them for you.
+- **Email Address (optional, for sync accounts):** If you choose to create a BibleMarker account to sync your study data across devices, we collect your email address. We use a passwordless sign-in: you enter your email, we email you a one-time code, and you enter that code to sign in. Your email is stored on our servers and is associated with your synced data.
+- **User Content:** All annotations, highlights, notes, keywords, studies, and other content you create in the app are stored locally on your device using SQLite. **If — and only if — you create an account and enable cloud sync, a copy of this content is uploaded to our servers** so it can be synchronized to your other signed-in devices (see Section 3).
+- **ESV API Key:** If you choose to use the ESV translation, you must provide your own API key obtained directly from Crossway. Kevin Spears does not provide API keys. Your key is stored on your device. If you turn on cloud sync, your app settings, including this key, are synced through our servers to your other signed-in devices. We do not use your key for anything else.
 
 ### 1.2 Automatically Collected Information
 
-- **Bible Text:** The ASV translation is included with the app and read locally. The NASB 2020 and NASB 1995 translations are free in-app downloads served from our servers (biblemarker.app, via Cloudflare). We log successful module downloads (module name, timestamp, and country) for the annual reporting required by our license with The Lockman Foundation; these logs are not tied to a sync account. Other SWORD module files are read locally from your device.
+- **Device Identifier, App Version, and Platform:** On launch, the app contacts our configuration service to retrieve feature settings. This request includes a random identifier generated when you first install the app, your app version, and your platform (for example, iOS, Android, macOS). This identifier is a random install ID — not your name, account, email, or any hardware or advertising identifier. It is used to control feature availability and to roll out or disable features. This happens for all users, including those who never create an account.
+- **IP Address (server-side):** When your device communicates with our servers (configuration, sign-in, sync, or Bible-module downloads), our hosting provider receives your IP address as a normal part of the network connection. We use it only to operate the service and to protect it from abuse (for example, rate limiting). We do not use it to build a profile of you.
+- **Bible Text:** The app reads Bible text from files stored on your device. The ASV is included with the app. The NASB 2020 and NASB 1995 are downloaded from our servers if you choose to install them. We log each of those downloads (translation, time, and country) for the reporting our license from The Lockman Foundation requires. The log is not linked to your account. Other translations are downloaded from CrossWire Bible Society.
 - **ESV Caching:** If you use the ESV API, fetched chapters may be cached locally on your device for offline access. Requests go directly from your device to Crossway's servers using your own API key.
-- **Usage Data:** The app stores local usage preferences and settings on your device. We do not collect analytics, advertising identifiers, or usage tracking.
+- **App Settings:** The app stores your preferences and settings on your device. If you turn on cloud sync, they are synced to your other signed-in devices.
+- **Anonymous Usage Data (optional, off by default):** If you turn on "Share anonymous usage data" (Settings → Backup & Sync → Privacy), the app sends us counts of certain actions. These are using the Discover features, choosing Read or Study, starting a reading plan, and finishing a day of one. Each count comes with your app version, your platform, and a random session ID that is made new each time the app starts. It never includes what you are reading, your marks, your notes, your account, or your install ID. We keep it for about three months. You can turn it off at any time. If you use cloud sync, this choice applies to all your signed-in devices.
+- **Maps:** When you view a map, the app downloads map images. The provider of those images receives your IP address and which part of the map you are viewing. We do not use your device's location.
+- **Updates:** After an update, the app may contact GitHub to fetch the release notes. On computers, it also checks GitHub for newer versions, which you can turn off in Settings → Help. GitHub receives your IP address when this happens.
 
-### 1.3 Third-Party Services
+### 1.3 Third-Party Services and Service Providers
 
-The app optionally integrates with one third-party Bible API service:
+We rely on the following third parties to operate BibleMarker:
 
-- **ESV API (Crossway):** Provides the ESV (English Standard Version) translation. Requires your own API key obtained directly from Crossway. Subject to their terms and privacy policy, including noncommercial use requirements. Requests are made directly from your device to Crossway's servers using your own key.
+- **Cloudflare:** Hosts our server infrastructure, databases, file storage, map files, optional usage counts, and feature-configuration service, and delivers our sign-in emails. Your account email, device identifiers, session tokens (stored only as hashes), and — if you enable sync — your study content are stored on Cloudflare's platform on our behalf. When you request a sign-in code, Cloudflare receives your email address and the one-time code so it can deliver the message.
+- **Esri (optional):** Provides the satellite images if you switch a map to Satellite.
+- **GitHub:** Provides the lettering used on maps, and the release notes and update check described above.
+- **CrossWire Bible Society (optional):** Provides downloads of public-domain Bible translations.
+- **Crossway (ESV API, optional):** Provides the ESV (English Standard Version) translation. Requires your own API key obtained directly from Crossway. Subject to their terms and privacy policy, including noncommercial use requirements. Requests are made directly from your device to Crossway's servers using your own key. We do not intercept, store, or have access to these requests.
 
-We do not intercept, store, or have access to any API requests made from your device to Crossway. You are responsible for complying with the terms of service of any API provider you use.
-
-We also use a service provider to operate the optional sync feature: Cloudflare (hosting and storage for our sync servers, and delivery of sign-in code emails). It processes data on our behalf and does not use it for its own purposes.
+You are responsible for complying with the terms of service of any Bible translation provider you use.
 
 ## 2. How We Use Your Information
 
-The app operates fully offline by default and stores data locally:
+- To store your study data on your device and make the app work offline.
+- If you enable cloud sync: to store and synchronize your study content across the devices signed in to your account.
+- To sign you in and keep you signed in (via your email and one-time codes).
+- To deliver Bible modules you request and to provide the ESV translation if you supply a key.
+- To operate and secure the service, including protecting it from abuse.
+- If you turn on usage sharing: to see which features are used, so we can improve the app.
 
-- All your annotations, notes, and study data remain on your device unless you sign in to sync
-- If you sign in to sync, your study data and settings are stored on our servers solely to synchronize them across your devices — we do not read, mine, sell, or share them
-- Your email address is used only to send sign-in codes and identify your sync account
-- API keys you provide are stored on your device (and synced with your other devices if you sign in) and are only used to make direct API calls from your device to Bible translation services
+We do not sell your personal information, and we do not use your study content for advertising or for training machine-learning models.
 
 ## 3. Data Storage and Security
 
-- **Local Storage:** All user data (annotations, notes, keywords, studies, API keys) is stored locally on your device in a SQLite database.
-- **Sync (optional):** If you sign in to the optional sync feature, your study data and settings are also stored on our servers. See Section 4 for details.
-- **Backup & Export:** You can export your data as backup files (JSON) or study exports (Markdown) saved to your device's Documents folder. On iOS, these files are accessible via the Files app. Exported files remain on your device and are not transmitted to any server.
-- **Security:** While we implement reasonable security measures, no method of electronic storage is 100% secure. You are responsible for maintaining the security of your device.
+- **Local Storage (default):** All user data (annotations, notes, keywords, studies, API keys, preferences) is stored locally on your device in a SQLite database. The database itself is never placed in any cloud folder.
+- **Account-Based Cloud Sync (optional):** If you create an account and enable sync, copies of your study content are uploaded to our servers (hosted on Cloudflare) and associated with your account so they can be synchronized to your other signed-in devices. Data is transmitted over encrypted connections (HTTPS/TLS). Our databases store account metadata — your email, device identifiers, and session tokens (as hashes only) — and your study content, reading plans, and app settings are stored as data files keyed to your account.
+- **Backup & Export:** You can export your data as backup files (JSON) or study exports (Markdown / PDF) saved to your device's Documents folder. On iOS, these files are accessible via the Files app. Exported files remain on your device unless you choose to share them.
+- **Security:** We use encrypted connections and store credentials only as hashes. However, no method of electronic storage or transmission is 100% secure. You are responsible for maintaining the security of your device and your email account.
 
-## 4. Sync Accounts
+## 4. Data Retention
 
-Sync is optional. The app is fully functional offline without an account.
-
-- **Sign-in:** You sign in with your email address and an 8-digit one-time code we email to you. There are no passwords, and we never store your password. Codes are single-use, expire after 10 minutes, and are stored only as cryptographic hashes.
-- **What we store:** When you use sync, our servers store your email address, your synced study data (studies, key word markings and annotations, notes, and observations such as lists, people, places, and time expressions), your app settings, the names and platforms of your signed-in devices, hashed session tokens (we store only a hash, never the token itself), and a count of how much sync storage your account uses.
-- **Where it is stored:** Sync data is stored on our servers, which run on Cloudflare infrastructure. Each account's data is isolated to that account and is transmitted over HTTPS.
-- **Sign out:** Signing out revokes that device's session on our servers and removes the session token from the device.
-- **Delete Account:** You can permanently delete your sync account at any time from within the app. This deletes all of your synced study data, your device registrations, all sessions, usage records, and your account record (including your email address) from our servers. Your local data on each device is not affected.
+- **Local data** remains on your device until you delete it within the app or uninstall the app.
+- **Synced account data** is retained on our servers for as long as your account exists. Sign-in codes expire shortly after they are issued, and inactive sign-in sessions expire automatically.
+- **Account deletion:** You can delete your account from within the app (Settings → Backup & Sync). Deleting your account removes your account and your synced content from our servers. Deleting your account does not delete the study data stored locally on your devices.
+- **Anonymous usage data** is kept for about three months. It is not linked to you or your account, so we cannot find or delete one person's data.
 
 ## 5. Data Sharing and Disclosure
 
-We do not sell, trade, or otherwise transfer your information to third parties:
+We do not sell, rent, or trade your personal information. We share information only:
 
-- Without sync, all data is stored locally on your device and we do not have access to it
-- With sync, your data is stored on our servers only to provide synchronization, and is shared only with the service provider that hosts and operates the service and delivers sign-in emails (Cloudflare), acting on our behalf
-- We do not read, sell, or share your study data with anyone
-
-If you use the ESV API, your requests are made directly from your device to Crossway's servers, and they may collect information according to their own privacy policy.
+- With the service providers listed in Section 1.3, who process data on our behalf to operate the service.
+- If required by law, regulation, or valid legal process.
+- If you use the ESV API, your requests are made directly from your device to Crossway's servers, and they may collect information according to their own privacy policy.
 
 ## 6. Your Rights and Choices
 
-- **Access Your Data:** All your data is stored on your device and accessible within the app.
-- **Delete Your Data:** You can delete all app data by uninstalling the app, which will remove all locally stored data. You can also clear specific annotations or studies within the app. If you use sync, you can permanently delete all server-side data with Delete Account in the app's settings.
-- **Sign Out:** You can sign out of sync at any time; the app continues to work fully offline.
+- **Access Your Data:** All your data is accessible within the app on your device.
+- **Usage Sharing is Optional:** It is off until you turn it on, and you can turn it off at any time (Settings → Backup & Sync → Privacy).
+- **Sync is Optional:** You can use BibleMarker entirely offline without creating an account. Cloud sync is off until you turn it on.
+- **Delete Your Data:** You can clear specific annotations or studies within the app, delete all local data by uninstalling the app, and delete your account and synced server data from within the app (Settings → Backup & Sync).
 - **API Key Management:** You can add, modify, or remove Bible API keys at any time through the app settings.
 
 ## 7. Children's Privacy
@@ -100,11 +97,11 @@ We may update this Privacy Policy from time to time. We will notify you of any c
 
 ## 9. California Privacy Rights
 
-If you are a California resident, you have certain rights under the California Consumer Privacy Act (CCPA), including the right to know what personal information we collect and the right to request deletion of your personal information. If you do not use sync, all data is stored locally on your device and we hold no personal information about you. If you use sync, you can delete everything we hold about you at any time using Delete Account in the app, or by contacting us.
+If you are a California resident, you have certain rights under the California Consumer Privacy Act (CCPA), including the right to know what personal information we collect, the right to request access to it, and the right to request its deletion. The personal information we may collect is described in Section 1. We do not sell your personal information. To exercise these rights, contact us using the details in Section 11, or use the in-app account deletion feature to remove your synced data.
 
 ## 10. GDPR Rights (European Users)
 
-If you are a resident of the European Economic Area (EEA), you have certain data protection rights, including the rights of access, rectification, erasure, and portability. If you do not use sync, we do not process your personal data on our servers, and your rights are exercised through your control over the data on your device. If you use sync, we process your email address and synced study data to provide the service (performance of a contract); you can erase this data at any time using Delete Account in the app, export your data from the app, or contact us to exercise your rights.
+If you are in the European Economic Area (EEA) or the United Kingdom, you have rights under the GDPR, including the rights to access, correct, delete, and port your personal data, and to object to or restrict certain processing. The legal bases on which we process your data are: your consent (for creating an account, enabling sync, and sharing anonymous usage data), the performance of our service to you (to sync and store the data you ask us to), and our legitimate interests (to secure the service and prevent abuse). You can exercise your deletion right directly via in-app account deletion, or contact us using the details below. Your data is processed using our service providers (Section 1.3), which may process data outside your country.
 
 ## 11. Contact Us
 
@@ -117,8 +114,8 @@ If you have any questions about this Privacy Policy, please contact us:
 
 Bible translations used in this app are subject to their respective copyrights and terms of use:
 
-- **NASB 2020 and NASB 1995 (New American Standard Bible®):** Copyright © 1960, 1971, 1977, 1995, 2020 by The Lockman Foundation. All rights reserved. Used under license from The Lockman Foundation and distributed as free in-app downloads from our servers.
 - **ASV (American Standard Version):** Public domain. Included with the app.
+- **NASB 2020 and NASB 1995 (New American Standard Bible®):** Copyright © 1960, 1971, 1977, 1995, 2020 by The Lockman Foundation. All rights reserved. Used under license.
 - **ESV (English Standard Version):** © 2001 by Crossway. Used by permission. All rights reserved. ESV text may not be used for commercial purposes without permission.
 - **Other translations:** Subject to their respective copyright holders' terms and conditions.
 

@@ -39,12 +39,6 @@ Translation-anchored records reference the bundled ASV module (`moduleId: "sword
 | Section heading | "The Witness of John" before 1:19 (covers through 1:34). |
 | Preferences | ASV, John 1, dark theme, sensible marking defaults. |
 
-### Screenshot note: highlights on words with symbols
-
-Restoring a backup turns off the highlight on any key word that also has a symbol
-(`normalizeImportedPresetMarking` in the app repo). After restoring, open **light** and
-**Word** in Key Words, set Marking to **Highlight** and save, so they match the guides.
-
 ### Screenshot note: Read and Study
 
 The guides use the 4.0 layout. Capture reading, Discover, reading plan and Text options

@@ -61,7 +61,7 @@ Tap the **Backup & Sync** tab. It has three sections:
 
 ## Your privacy
 
-At the bottom of the **Backup & Sync** tab is a switch called **Share anonymous usage data**. It's off unless you turn it on. When it's on, the app sends a simple count of which Discover features get used, which helps decide what to improve. It never includes what you're reading, your marks, your notes, or your account.
+At the bottom of the **Backup & Sync** tab is a switch called **Share anonymous usage data**. It's off unless you turn it on. When it's on, the app sends simple counts of how often Discover, Read and Study, and reading plans are used, which helps decide what to improve. It never includes what you're reading, your marks, your notes, or your account.
 
 ## Where to get help
 
