@@ -1,12 +1,14 @@
 ---
 title: Lists & Flow
 description: Gather what you're noticing into simple lists, and follow the "therefores" to see where the passage is heading.
-order: 6
+order: 7
 ---
 
 If you've ever studied with a notebook open beside your Bible, you know the habit: as you read, you keep a running list in the margin — every name Jesus is called, everything a passage says about love. BibleMarker's **Lists** tab is that margin, and it never runs out of room. And when the text draws a conclusion — a "therefore," a "so that" — the **Flow** tab gives you a place to write down where the argument is going.
 
-Both live in the **Observe** panel: tap **Observe** (🔍), the second of the five buttons along the bottom of the screen. **Lists** is the first tab in the row across the top; **Flow** is the last.
+Both live in the **Observe** panel. In **Study**, tap **Observe** (🔍), the third of the five buttons along the bottom of the screen. **Lists** is the first tab in the row across the top; **Flow** is the last.
+
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read**, tap it and choose **Study**. (On a wide screen, **Read** and **Study** sit side by side at the top.)
 
 > **Don't worry:** Lists are just collections of notes. You can rename them, add to them, or remove entries any time — nothing is set in stone.
 
@@ -24,7 +26,7 @@ Tap a list to open it, and you'll see every entry with its verse — the noted p
 
 The natural way to build a list is straight from the text, as you read:
 
-1. In the reading view, drag your finger across the phrase you want to keep — "the Lamb of God," for example.
+1. On the page, drag your finger across the phrase you want to keep — "the Lamb of God," for example.
 2. A little menu appears. Tap **Observe**.
 3. Choose the list it belongs to — or create a new one right there, with a name like "Names of Jesus in John 1."
 4. The phrase and its verse are added to the list. Keep reading; when you spot the next one, do it again.

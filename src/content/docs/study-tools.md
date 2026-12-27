@@ -1,14 +1,16 @@
 ---
 title: Study Tools
 description: Your study books on the shelf — look up people, original Hebrew and Greek words, and related verses, all built in.
-order: 8
+order: 9
 ---
 
 If you've ever kept a shelf of study books next to your Bible — a concordance, a Bible dictionary, a book of cross-references — this guide is for you. **Study Tools** is that whole shelf, built right into the app. Everything here works offline, and nothing you do in this panel changes your marks or notes. You're just looking things up, the same as pulling a book off the shelf.
 
-To open it, tap **Study Tools** (📖) — the fourth of the five buttons along the bottom of the screen. Across the top of the panel you'll see a row of tabs: **Chapter**, **Search**, **Strong's**, **Hebrew/Greek**, and **Cross-Refs**. We'll walk through them one at a time.
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read**, tap it and choose **Study**. (On a wide screen, **Read** and **Study** sit side by side at the top.)
 
-> **Tip:** On a computer, pressing the number key **4** opens Study Tools instantly.
+To open it, tap **Study Tools** (📖) — the last of the five buttons along the bottom of the screen. Across the top of the panel you'll see a row of tabs: **Chapter**, **Search**, **Strong's**, **Hebrew/Greek**, and **Cross-Refs**. We'll walk through them one at a time.
+
+> **Tip:** On a computer, pressing the number key **4** while you're in Study opens Study Tools instantly.
 
 ## Who's in this chapter
 
@@ -58,6 +60,8 @@ Scripture explains scripture — one verse often echoes another written centurie
 ![The Cross-Refs tab with verse-number buttons and the cross-references for John 1:1, grouped by book](../../assets/docs/study-tools/study-tools-03-crossrefs.png)
 
 Tap verse **1** in John 1, for example, and you'll see related verses grouped by book — Genesis 1:1, Revelation 19:13, Colossians 1:17, 1 John 1:1–2, and more. It's the margin-notes column from a study Bible, without the tiny print.
+
+> **Tip:** You can get to these from **Read** too. Tap the number at the start of a verse, then **Cross-References** or **Hebrew/Greek**.
 
 ## Search everything
 

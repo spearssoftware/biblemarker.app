@@ -1,7 +1,7 @@
 ---
 title: Create a Study
 description: Set up a named study notebook, make it active, and keep each book's markings in its own place.
-order: 3
+order: 5
 ---
 
 A study in BibleMarker is like a named notebook. Everything you do while a study is active — the key words you mark, the observations you jot down — is kept inside that notebook. When you finish the Gospel of John and start Romans, you can open a fresh notebook and begin with a clean page, while everything from John stays safely where you left it.
@@ -12,13 +12,15 @@ A study can also be tied to a single book of the Bible, so your John notebook st
 
 ## Create a study
 
-1. Tap the **Settings** button (⚙️) — the last of the five buttons along the bottom of the screen.
-2. Tap **Studies**.
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read**, tap it and choose **Study**. (On a wide screen, **Read** and **Study** sit side by side at the top.)
+
+1. Tap the **⋯** button at the top right of the screen, then tap **Settings**.
+2. Tap **Studies**. (This tab only appears in Study.)
 3. Tap **Create New Study**.
 4. Give it a name — something like "Gospel of John."
 5. Choose a book, if you'd like. The book picker starts on **All books**, which means the study isn't tied to any one book. To keep this notebook about one book, pick it here — for example, John.
 
-   ![The Create New Study form with a name field and a book picker set to All books](../../assets/docs/create-a-study/create-a-study-02-new-study-form.png)
+   ![The Create New Study form with the name Gospel of John typed in and the book picker still set to All books](../../assets/docs/create-a-study/create-a-study-02-new-study-form.png)
 
 6. Save it, and your new study appears in the list.
 
@@ -28,16 +30,18 @@ A study can also be tied to a single book of the Bible, so your John notebook st
 
 Creating a study doesn't open it — you also need to make it the active one. In the same **Studies** list, find your study and tap **Set Active**. That's it: your new notebook is now the open one, and everything you mark from here on goes into it.
 
-![The Your Studies list showing a study named Gospel of John scoped to John, with Set Active, Export PDF, Edit, and Delete buttons](../../assets/docs/create-a-study/create-a-study-01-studies-tab.png)
+![The Your Studies list showing My Bible and a study named Gospel of John scoped to John, with Set Active, Export PDF, Edit, and Delete buttons](../../assets/docs/create-a-study/create-a-study-01-studies-tab.png)
 
-Each study in the list has four buttons:
+At the top of the list is **My Bible**. That's your everyday Bible, with no study open. Marks you make in **Read** always go there. To close a study in **Study**, tap **Set Active** next to **My Bible**.
+
+Each study you've created has four buttons:
 
 - **Set Active** — open this notebook and start working in it.
 - **Export PDF** — turn the study into a PDF you can print or share.
 - **Edit** — change the study's name or its book.
 - **Delete** — remove the study. The app will ask you to confirm first, so you won't lose anything by accident.
 
-Switching between studies works the same way: come back to **Settings** → **Studies** and tap **Set Active** on a different one. Nothing is lost when you switch — each notebook keeps its own contents, waiting for you to come back.
+Switching between studies works the same way: come back to **⋯** → **Settings** → **Studies** and tap **Set Active** on a different one. Nothing is lost when you switch — each notebook keeps its own contents, waiting for you to come back.
 
 ## How a study affects your key words
 
@@ -50,4 +54,4 @@ When no study is active, key words you create go to "All Studies" instead — a 
 ## Where to go next
 
 - [Marking Key Words](/docs/marking-keywords/) — now that your notebook is ready, mark your first word in it.
-- [Getting Started](/docs/getting-started/) — a refresher on the five buttons along the bottom.
+- [Getting Started](/docs/getting-started/) — a refresher on Read, Study, and the buttons along the bottom.

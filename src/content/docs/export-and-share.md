@@ -1,7 +1,7 @@
 ---
 title: Export & Share (PDF)
 description: Save a marked-up chapter or a whole study as a PDF you can print, share, or keep.
-order: 9
+order: 10
 ---
 
 Everything you mark and write in BibleMarker stays safely in the app — but it doesn't have to stay there. Think of this as the copy machine: you can make a copy of your marked-up chapter or your study notes and take it anywhere. Print it out, email it to a friend, or bring it to your study group. Making a copy never changes the original — your work in the app stays exactly as it is.
@@ -30,10 +30,10 @@ At the bottom of the window you'll also see a small note crediting the translati
 
 If you want a copy of a whole study — all the observations you've gathered, not just one chapter — you can export the study itself:
 
-1. Tap **Settings** (⚙️), the last of the five buttons along the bottom of the screen.
-2. Tap the **Studies** tab.
-3. Tap the study you want.
-4. Tap **Export PDF**.
+1. Switch to **Study**, if you aren't there already. Studies don't appear in **Read**.
+2. Tap the **⋯** button at the top right of the screen, then tap **Settings**.
+3. Tap the **Studies** tab.
+4. Find the study you want and tap **Export PDF** beside it.
 
 That saves a PDF of that study's observations. (If you haven't set up a study yet, the [Create a Study](/docs/create-a-study/) guide shows you how.)
 
@@ -41,7 +41,7 @@ That saves a PDF of that study's observations. (If you haven't set up a study ye
 
 There's one more option, and it's a good one for peace of mind: saving all your study notes — your observations, interpretations, and applications — as one readable document, organized by book and chapter.
 
-1. Tap **Settings** (⚙️), then the **Studies** tab.
+1. In **Study**, tap **⋯**, then **Settings**, then the **Studies** tab.
 2. Scroll to the section called **Export study notes**.
 3. Tap **Export Study Notes (Markdown)**.
 

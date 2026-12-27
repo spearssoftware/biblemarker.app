@@ -6,16 +6,18 @@ order: 4
 
 Marking a key word is the main thing you'll do in BibleMarker. A key word is a word you want to follow through a passage — usually one that repeats, like "light" in John 1. Once you mark it, BibleMarker colors it the same way everywhere it appears, just like going through the page with a colored pencil — except the app does the coloring for you.
 
-Let's do one together, step by step.
+If you just want to color a word as you read, skip down to [A quick mark while you read](#a-quick-mark-while-you-read). Otherwise, let's do a key word together, step by step.
 
 > **Don't worry:** Nothing here is set in stone. Every color, symbol, and mark can be changed later, and if you tap the wrong thing, just tap **Cancel**.
+
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read**, tap it and choose **Study**. (On a wide screen, **Read** and **Study** sit side by side at the top.)
 
 ## Mark your first key word
 
 1. Find a word you want to follow. We'll use the word "light" in John 1.
 2. Press and hold the word, then let go. If you want a phrase instead of a single word, drag your finger across all the words first. A little menu appears with the word shown at the top.
 
-   ![The word "light" selected, with a menu showing Key Word, Add as a Match, and Apply Key Word](../../assets/docs/marking-keywords/marking-keywords-01-selection-menu.png)
+   ![The word "light" selected, with a menu showing a row of colors, then Key Word, Add as a Match, and Apply Key Word](../../assets/docs/marking-keywords/marking-keywords-01-selection-menu.png)
 
 3. Tap **Key Word**. A form opens — and notice the word is already filled in for you under **Word or Phrase**. You don't have to type anything.
 
@@ -32,6 +34,18 @@ Let's do one together, step by step.
 And there it is — every place the word "light" appears is marked, all at once. You marked it one time; BibleMarker did the rest.
 
 ![John 1 with "light" highlighted in gold with sun symbols, "Word" in blue with book symbols, and "believe" underlined in green](../../assets/docs/marking-keywords/marking-keywords-03-marked-passage.png)
+
+## A quick mark while you read
+
+You don't have to be in **Study** to mark a word. In **Read**, press and hold a word and a simpler menu appears:
+
+![The marking menu in Read, with Highlight, Underline, and Text color, a row of colors, and the choice of Just here or every match in the chapter](../../assets/docs/marking-keywords/marking-keywords-09-read-sheet.png)
+
+1. Choose **Highlight**, **Underline**, or **Text color**.
+2. Pick a color.
+3. Tap **Just here** to mark only that spot, or the button beside it to mark every place the word appears in this chapter.
+
+To change or remove a mark later, tap it.
 
 ## Catch other forms of the word
 
@@ -65,7 +79,7 @@ That marks only this one selected spot. Every other "it" in the Bible is left al
 
 ## Edit a key word later
 
-All your key words live behind the **Key Words** button (✏️) — the first of the five buttons along the bottom of the screen. Tap it to see the list, then tap any key word to open it back up. Change the color, swap the symbol, add more matches — anything you set before, you can change now. Tap **Save** when you're happy.
+All your key words live behind the **Key Words** button (✏️) — the second of the five buttons along the bottom of the screen in Study. Tap it to see the list, then tap any key word to open it back up. Change the color, swap the symbol, add more matches — anything you set before, you can change now. Tap **Save** when you're happy.
 
 ## Keep a key word to one book
 
@@ -81,17 +95,15 @@ If your word only matters in the book you're studying, tap **+ Add Scope** and c
 
 Marking words isn't the only way to capture what you're seeing. You can also write in the margin, so to speak:
 
-1. Tap the verse number at the start of any verse. A small menu appears.
+1. Tap the verse number at the start of any verse. A small menu appears. In **Read** it's shorter: **Add Note**, **Cross-References**, and **Hebrew/Greek**.
 
-   ![The verse-number menu showing Add Section Heading, Add Note, Add Observation, Add Time Expression, Cross-References, and Hebrew-Greek](../../assets/docs/marking-keywords/marking-keywords-08-verse-menu.png)
+   ![The verse-number menu in Study showing Add Section Heading, Add Note, Add Observation, Add Time Expression, Cross-References, and Hebrew/Greek](../../assets/docs/marking-keywords/marking-keywords-08-verse-menu.png)
 
 2. Tap **Add Note** to jot down a thought about that verse — like a sticky note attached right where you need it. Write what you like and save it.
 
    ![The note editor open under verse 14, with an existing note shown above it](../../assets/docs/marking-keywords/marking-keywords-06-verse-note.png)
 
-3. Or tap **Add Section Heading** to give a stretch of verses your own title — the way study Bibles put a heading above each section, except these are yours.
-
-> **Tip:** Notes understand a simple formatting style called Markdown — for example, putting `**stars**` around a word makes it **bold**. But plain sentences work perfectly well; you never have to use it.
+3. In **Study**, you can also tap **Add Section Heading** to give a stretch of verses your own title — the way study Bibles put a heading above each section, except these are yours.
 
 That's the whole thing: mark a word, give it a color, catch its other forms and its pronouns, and decide where it should appear. Do this a few times and it'll feel like second nature.
 

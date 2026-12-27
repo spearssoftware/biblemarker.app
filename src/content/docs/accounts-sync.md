@@ -1,7 +1,7 @@
 ---
 title: Accounts & Sync
 description: Sign in with just your email — no password — to keep your studies safe and in sync across your devices.
-order: 2
+order: 11
 ---
 
 If you use BibleMarker on more than one device — say, a tablet at home and a phone in your bag — an account keeps your markings and notes the same on both. This guide shows you how to sign in, what gets synced, and how to sign out again.
@@ -18,7 +18,7 @@ An account is only useful for one thing: keeping your work in sync between two o
 
 There's no password to invent and no password to forget. BibleMarker signs you in with your email address and a short code it sends you. Here's how:
 
-1. Tap **Settings** (⚙️) — the last of the five buttons along the bottom of the screen.
+1. Tap the **⋯** button at the top right of the screen, then tap **Settings**.
 2. Tap **Backup & Sync**.
 3. Find the section called **Sync across devices**.
 4. Type your email address into the box and send it off.
@@ -40,14 +40,15 @@ When you're signed in, BibleMarker keeps these in step across your devices:
 - Your **key words** and their colors and symbols
 - Your **notes**
 - Your **observations** — lists, people, places, and time expressions
+- Your **reading plans** and which days you've finished
 
-One thing that does *not* sync: the Bible translations you've downloaded. Those are big files, so each device downloads its own copy from **Settings** → **Bible**. Your markings will still appear in the right places either way.
+One thing that does *not* sync: the Bible translations you've downloaded. Those are big files, so each device downloads its own copy from **⋯** → **Settings** → **Bible**. Your markings will still appear in the right places either way.
 
 Creating an account stores your email address and your synced study data on the developer's servers — nothing else.
 
 ## Signing out and removing your account
 
-Both live in the same place you signed in: **Settings** (⚙️) → **Backup & Sync**, in the **Sync across devices** section.
+Both live in the same place you signed in: **⋯** → **Settings** → **Backup & Sync**, in the **Sync across devices** section.
 
 - **Sign out** stops syncing on this device. Your studies stay on the device — nothing is deleted.
 - **Delete Account** removes your account and your synced data from the servers. Use this if you decide you no longer want anything stored online.

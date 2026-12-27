@@ -1,7 +1,7 @@
 ---
 title: People, Places & Time
 description: Keep track of who's in the passage, where things happen, and when — like three running lists in your notebook.
-order: 5
+order: 6
 ---
 
 Good Bible study starts with simple questions: *Who is here? Where are they? When is this happening?* If you've ever kept those answers in the margin of a notebook, BibleMarker gives each one its own page — a running list of the people, the places, and the time expressions you notice, with every verse gathered underneath.
@@ -10,9 +10,11 @@ Good Bible study starts with simple questions: *Who is here? Where are they? Whe
 
 ## Open the Observe panel
 
-Tap **Observe** (🔍) — the second of the five buttons along the bottom of the screen. A panel opens with a row of tabs across the top: **Lists**, **People**, **Places**, **Time**, and **Flow**. This guide covers the middle three. (Lists and Flow have [their own guide](/docs/lists-and-flow/).)
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read**, tap it and choose **Study**. (On a wide screen, **Read** and **Study** sit side by side at the top.)
 
-> **Tip:** On a computer, pressing the number **2** opens the Observe panel straight away.
+Tap **Observe** (🔍) — the third of the five buttons along the bottom of the screen. A panel opens with a row of tabs across the top: **Lists**, **People**, **Places**, **Time**, and **Flow**. This guide covers the middle three. (Lists and Flow have [their own guide](/docs/lists-and-flow/).)
+
+> **Tip:** On a computer, pressing the number **2** while you're in Study opens the Observe panel straight away.
 
 Each of these three tabs works the same way, so once you've learned one, you've learned them all.
 
@@ -24,7 +26,7 @@ Tap **People**. This is your list of everyone who appears in the text — like a
 
 To add a person straight from the text:
 
-1. In the reading view, drag your finger across the person's name — "John the Baptist," for example.
+1. On the page, drag your finger across the person's name — "John the Baptist," for example.
 2. A little menu appears. Tap **Add Person**.
 3. That's it. The person now appears in the People tab, along with the verse you found them in.
 

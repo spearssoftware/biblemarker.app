@@ -34,10 +34,22 @@ Translation-anchored records reference the bundled ASV module (`moduleId: "sword
 | Places | Bethany beyond the Jordan (1:28), Galilee (1:43) — with coordinates. |
 | Time | "In the beginning" (1:1) and the repeated "On the morrow" (1:29, 35, 43), in chronological order. ASV wording; other translations say "The next day". |
 | Observation list | "Names of Jesus in John 1" (linked to the *Word* key word): the Word, the Lamb of God, the Son of God, Rabbi, King of Israel. |
-| Note | Verse note on John 1:14 (Markdown). |
+| Note | Verse note on John 1:14. |
 | Chapter titles | John 1 "The Word Became Flesh", John 3 "You Must Be Born Again". |
 | Section heading | "The Witness of John" before 1:19 (covers through 1:34). |
 | Preferences | ASV, John 1, dark theme, sensible marking defaults. |
+
+### Screenshot note: highlights on words with symbols
+
+Restoring a backup turns off the highlight on any key word that also has a symbol
+(`normalizeImportedPresetMarking` in the app repo). After restoring, open **light** and
+**Word** in Key Words, set Marking to **Highlight** and save, so they match the guides.
+
+### Screenshot note: Read and Study
+
+The guides use the 4.0 layout. Capture reading, Discover, reading plan and Text options
+screens in **Read**, and everything else in **Study**, in the light theme on an upright
+tablet-sized window (1032 × 1376, saved at 1600 × 2133).
 
 ### Screenshot note: no active study
 
