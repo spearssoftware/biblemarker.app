@@ -13,7 +13,7 @@ Have you ever read a chapter and wondered where it happened, or who all these pe
 - **In Read:** pull up the small handle at the bottom edge of the page, or just tap it. On a wide screen, such as a computer, the handle is at the right edge.
 - **In Study:** tap **Discover** (🧭), the first of the five buttons along the bottom.
 
-The page stays open beside it, so you can read and look at the same time. To give one side more room, drag the bar between them. To close Discover, tap the **×** at its top right.
+The page stays open beside it, so you can read and look at the same time. To give one side more room, drag the bar between them. To close Discover, tap the **×** at its top right. In Read, you can also tap the bar.
 
 ![The Discover panel open below John 1, with commentary on verses 1 to 5 and a list of who's here](../../assets/docs/discover/discover-01-panel.png)
 

@@ -26,7 +26,7 @@ See the small handle at the bottom edge of the page? Pull it up, or just tap it.
 
 ![The Discover panel open below John 1, with commentary and a list of who's here](../../assets/docs/discover/discover-01-panel.png)
 
-Tap the **×** at the top right of the panel to close it. There's more in the [Discover](/docs/discover/) guide.
+Tap the **×** at the top right of the panel, or tap the bar at its edge, to close it. There's more in the [Discover](/docs/discover/) guide.
 
 ## The three dots
 
