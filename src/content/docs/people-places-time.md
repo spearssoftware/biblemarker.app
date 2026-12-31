@@ -10,7 +10,7 @@ Good Bible study starts with simple questions: *Who is here? Where are they? Whe
 
 ## Open the Observe panel
 
-> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read**, tap it and choose **Study**. (On a wide screen, **Read** and **Study** sit side by side at the top.)
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read** or **Plan**, tap it and choose **Study**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 
 Tap **Observe** (🔍) — the third of the five buttons along the bottom of the screen. A panel opens with a row of tabs across the top: **Lists**, **People**, **Places**, **Time**, and **Flow**. This guide covers the middle three. (Lists and Flow have [their own guide](/docs/lists-and-flow/).)
 

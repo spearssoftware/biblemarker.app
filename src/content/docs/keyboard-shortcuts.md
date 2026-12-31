@@ -12,7 +12,8 @@ If you use BibleMarker on a computer — Mac, Windows, or Linux — a few keys c
 | **J** / **K** | Next / previous chapter — like flipping pages |
 | **Cmd+F** (Mac) or **Ctrl+F** (Windows/Linux) | Open Search |
 | **Cmd+1** or **Ctrl+1** | Switch to **Read** |
-| **Cmd+2** or **Ctrl+2** | Switch to **Study** |
+| **Cmd+2** or **Ctrl+2** | Switch to **Plan** |
+| **Cmd+3** or **Ctrl+3** | Switch to **Study** |
 | **1** | Open **Key Words** (in Study) |
 | **2** | Open **Observe** (in Study) |
 | **3** | Open **Analyze** (in Study) |

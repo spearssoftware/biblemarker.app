@@ -32,10 +32,9 @@ Tap the **×** at the top right of the panel, or tap the bar at its edge, to clo
 
 The **⋯** button at the top right of the screen holds the things you need now and then.
 
-![The menu under the three dots, listing Export page, Reading plans, Text options, and Settings](../../assets/docs/getting-started/getting-started-06-more-menu.png)
+![The menu under the three dots, listing Export page, Text options, and Settings](../../assets/docs/getting-started/getting-started-06-more-menu.png)
 
 - **Export page…** — save the chapter as a PDF you can print or share.
-- **Reading plans** — read a book, or the whole Bible, a little each day. See [Reading Plans](/docs/reading-plans/).
 - **Text options** — make the text bigger or change the lettering. On a wide screen this is its own button at the top, marked **Aa**.
 - **Settings** — download Bible translations and keep a backup of your work.
 
@@ -51,11 +50,17 @@ When you first open the app, you'll also be offered three free downloads: the **
 
 You can even show up to three translations side by side — handy for comparing how different translators worded the same verse.
 
+## Read a little each day
+
+Tap **Read** at the top of the screen and choose **Plan**. This is where you can read a book, or the whole Bible, a little each day. Pick a plan, and each day's chapters will be waiting for you there. See [Reading Plans](/docs/reading-plans/).
+
+![The menu for choosing between Read, Plan, and Study](../../assets/docs/getting-started/getting-started-07-mode-menu.png)
+
+On a wide screen, **Read**, **Plan** and **Study** sit side by side, so just tap the one you want.
+
 ## When you want to study
 
-**Read** keeps things simple. When you're ready to dig deeper, switch to **Study**: tap **Read** at the top of the screen and choose **Study**. On a wide screen, **Read** and **Study** sit side by side, so just tap the one you want.
-
-![The menu for choosing between Read and Study](../../assets/docs/getting-started/getting-started-07-mode-menu.png)
+**Read** keeps things simple. When you're ready to dig deeper, switch to **Study** the same way: tap the button at the top of the screen and choose **Study**.
 
 In **Study**, a row of five buttons appears along the bottom of the screen.
 
@@ -75,9 +80,9 @@ In **Study**, a row of five buttons appears along the bottom of the screen.
 
 5. **Study Tools** (📖) — like having study books on the shelf. Look up related verses and the original Hebrew and Greek words whenever you're curious.
 
-You can switch between **Read** and **Study** as often as you like. Your marks and notes stay put either way.
+You can switch between **Read**, **Plan** and **Study** as often as you like. Your marks and notes stay put either way.
 
-> **Tip:** On a computer, press **Cmd+1** (Mac) or **Ctrl+1** (Windows/Linux) for Read, and the same with **2** for Study. There are a few more on the [Keyboard Shortcuts](/docs/keyboard-shortcuts/) page.
+> **Tip:** On a computer, press **Cmd+1** (Mac) or **Ctrl+1** (Windows/Linux) for Read, and the same with **2** for Plan and **3** for Study. There are a few more on the [Keyboard Shortcuts](/docs/keyboard-shortcuts/) page.
 
 There's no wrong way to explore. Tap around, and if you ever want the plain page back, choose **Read**.
 

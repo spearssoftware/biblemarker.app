@@ -6,7 +6,7 @@ order: 9
 
 If you've ever kept a shelf of study books next to your Bible — a concordance, a Bible dictionary, a book of cross-references — this guide is for you. **Study Tools** is that whole shelf, built right into the app. Everything here works offline, and nothing you do in this panel changes your marks or notes. You're just looking things up, the same as pulling a book off the shelf.
 
-> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read**, tap it and choose **Study**. (On a wide screen, **Read** and **Study** sit side by side at the top.)
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read** or **Plan**, tap it and choose **Study**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 
 To open it, tap **Study Tools** (📖) — the last of the five buttons along the bottom of the screen. Across the top of the panel you'll see a row of tabs: **Chapter**, **Search**, **Strong's**, **Hebrew/Greek**, and **Cross-Refs**. We'll walk through them one at a time.
 

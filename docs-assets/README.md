@@ -39,10 +39,10 @@ Translation-anchored records reference the bundled ASV module (`moduleId: "sword
 | Section heading | "The Witness of John" before 1:19 (covers through 1:34). |
 | Preferences | ASV, John 1, dark theme, sensible marking defaults. |
 
-### Screenshot note: Read and Study
+### Screenshot note: Read, Plan and Study
 
-The guides use the 4.0 layout. Capture reading, Discover, reading plan and Text options
-screens in **Read**, and everything else in **Study**, in the light theme on an upright
+The guides use the 4.0 layout. Capture reading, Discover and Text options
+screens in **Read**, reading plan screens in **Plan**, and everything else in **Study**, in the light theme on an upright
 tablet-sized window (1032 × 1376, saved at 1600 × 2133).
 
 ### Screenshot note: no active study
