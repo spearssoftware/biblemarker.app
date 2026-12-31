@@ -6,7 +6,7 @@ order: 8
 
 After a while of marking and note-taking, your chapters start to fill up with color — just like a well-loved paper Bible. The **Analyze** panel is where you step back from the page and look at the whole book from above: every mark, every theme, every place and date, gathered into one view. It's also where the study turns personal, with room to write what the passage *means* and what you'll *do* about it.
 
-> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read**, tap it and choose **Study**. (On a wide screen, **Read** and **Study** sit side by side at the top.)
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read** or **Plan**, tap it and choose **Study**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 
 Tap **Analyze** (📊) — the fourth of the five buttons along the bottom of the screen. A row of tabs appears across the top: **Chapter**, **Overview**, **Timeline**, **Places**, **Themes**, **Interpret**, and **Apply**. Let's take a short walk through each one.
 

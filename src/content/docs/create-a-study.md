@@ -12,7 +12,7 @@ A study can also be tied to a single book of the Bible, so your John notebook st
 
 ## Create a study
 
-> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read**, tap it and choose **Study**. (On a wide screen, **Read** and **Study** sit side by side at the top.)
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read** or **Plan**, tap it and choose **Study**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 
 1. Tap the **⋯** button at the top right of the screen, then tap **Settings**.
 2. Tap **Studies**. (This tab only appears in Study.)

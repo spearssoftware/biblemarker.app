@@ -8,7 +8,7 @@ If you've ever studied with a notebook open beside your Bible, you know the habi
 
 Both live in the **Observe** panel. In **Study**, tap **Observe** (🔍), the third of the five buttons along the bottom of the screen. **Lists** is the first tab in the row across the top; **Flow** is the last.
 
-> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read**, tap it and choose **Study**. (On a wide screen, **Read** and **Study** sit side by side at the top.)
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read** or **Plan**, tap it and choose **Study**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 
 > **Don't worry:** Lists are just collections of notes. You can rename them, add to them, or remove entries any time — nothing is set in stone.
 

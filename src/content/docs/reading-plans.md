@@ -8,29 +8,30 @@ A reading plan splits up a big read into small daily pieces, like the schedule t
 
 ## Start a plan
 
-1. Tap the **⋯** button at the top right of the screen.
-2. Tap **Reading plans**.
-3. Tap **New plan**.
-4. Under **What to read**, choose **Whole Bible**, **Old Testament**, **New Testament**, or **One book**. If you choose one book, pick which one.
-5. Under **How many days**, tap one of the suggestions or type your own number. Just below, you'll see about how many chapters a day that means.
+1. Tap **Read** at the top of the screen and choose **Plan**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
+2. Tap one of the suggested plans, or tap **Choose my own**.
+3. Under **What to read**, choose **Whole Bible**, **Old Testament**, **New Testament**, or **One book**. If you choose one book, pick which one.
+4. Under **How many days**, tap one of the suggestions or type your own number. Just below, you'll see about how many chapters a day that means.
 
    ![The new plan form set to the Gospel of John in 7 days, about 3 chapters a day](../../assets/docs/reading-plans/reading-plans-01-new-plan.png)
 
-6. Tap **Start plan**. Today is day 1.
+5. Tap **Start plan**. Today is day 1.
 
 > **Tip:** Not sure how long to take? Fewer chapters a day is easier to keep up. The Gospel of John in 14 days is a gentle first plan.
 
 ## Read each day
 
-Your plan now shows which day you're on and what to read. Tap **Read** to go straight there.
+Whenever you choose **Plan**, today's chapters are waiting for you. Tap **Start reading** to go straight there.
 
-![A reading plan called John in 7 days, on day 1 of 7, with John 1 to 3 to read](../../assets/docs/reading-plans/reading-plans-02-plan-card.png)
+![Today's reading in Plan: John in 7 days, day 1, with John 1, John 2 and John 3 to read and a Start reading button](../../assets/docs/reading-plans/reading-plans-02-today.png)
 
-While you're reading, a line at the top of the chapter reminds you of the day's reading.
+When you reach the end of a chapter, a button takes you on to the next one in the day's reading. At the end of the last one, tap **Mark day 1 complete** (or whichever day you're on). You'll come back to your plan, which says **Done for today** and shows what's next. If you're enjoying yourself, tap **Read ahead**.
 
-![John 1 with a line at the top saying John in 7 days, Day 1, John 1 to 3](../../assets/docs/reading-plans/reading-plans-03-strip.png)
+![Plan after the day's reading, saying Done for today, with John 4 to 6 for tomorrow](../../assets/docs/reading-plans/reading-plans-03-done.png)
 
-When you reach the end of a chapter, a button takes you on to the next one in the day's reading. At the end of the last one, tap **Mark day 1 complete** (or whichever day you're on). If you're enjoying yourself, tap **Read on** to start the next day early.
+To see your plan again while you're reading, tap **Plan** at the top and choose **Plan**.
+
+Would you rather just read, say at church? Choose **Read**. Your plan stays out of sight until you come back to **Plan**.
 
 ## If you miss a day
 
@@ -41,11 +42,11 @@ It happens to everyone. Your plan will tell you how many days behind you are, an
 
 ## See the whole plan, or remove it
 
-Tap the name of a plan to see every day in it. You can check days off here, for example if you did the reading in a paper Bible, and uncheck one if you tapped it by mistake.
+In **Plan**, tap **See all days** to see every day of your plan. You can check days off here, for example if you did the reading in a paper Bible, and uncheck one if you tapped it by mistake.
 
 To remove a plan, open it the same way and tap **Delete plan**. Your marks and notes in those chapters stay where they are.
 
-You can have more than one plan going at once. And if you [sync your devices](/docs/accounts-sync/), your plans go with you.
+You can have more than one plan going at once. Tap **New plan** to add another, and **My plans** to see them all. And if you [sync your devices](/docs/accounts-sync/), your plans go with you.
 
 ## Where to go next
 
