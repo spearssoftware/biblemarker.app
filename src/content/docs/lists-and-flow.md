@@ -18,24 +18,30 @@ A list is a simple question you keep asking as you read. Take John chapter 1 and
 
 ![The Lists tab showing a list called "Names of Jesus in John 1" with 5 verses](../../assets/docs/lists-and-flow/lists-and-flow-01-lists.png)
 
-Tap a list to open it, and you'll see every entry with its verse — the noted phrase highlighted right in the verse text, so each one stays in context.
+Tap a list to open it, and you'll see every entry with its verse, so each one stays in context. Wherever the list's key word appears in a verse, it's highlighted.
 
 ![The list expanded, showing entries like "the Word" and "the Lamb of God" with their verses](../../assets/docs/lists-and-flow/lists-and-flow-02-list-items.png)
 
 ## Make a list and add to it
 
-The natural way to build a list is straight from the text, as you read:
+Every list is about one of your key words, so mark the word first if you haven't yet (see [Marking Key Words](/docs/marking-keywords/)). Then start the list:
 
-1. On the page, drag your finger across the phrase you want to keep — "the Lamb of God," for example.
-2. A little menu appears. Under **Record**, tap **Observation**.
-3. Choose the list it belongs to — or create a new one right there, with a name like "Names of Jesus in John 1."
-4. The phrase and its verse are added to the list. Keep reading; when you spot the next one, do it again.
+1. In the **Lists** tab, tap **+ New List**.
+2. Give it a title, like "Names of Jesus in John 1."
+3. Under **Key word**, choose the key word it's about — "Word," for this one.
+4. Tap **Create**.
 
-You can also tap the **verse number** at the start of a verse and choose **Observation** — handy when the whole verse belongs on the list. And from the Lists tab itself, the **+ New List** button starts an empty list you can fill as you go.
+Now fill it as you read:
+
+1. When a verse has something for your list, tap the **verse number** and choose **Observation**. The Lists tab opens.
+2. Tap your list to open it, then tap **+ Add for** with that verse beside it, such as **+ Add for John 1:29**.
+3. Write what you see — "the Lamb of God" — and tap **Add**.
+
+There's a shortcut for a word you've already marked: press and hold it, then tap **Observation**. BibleMarker opens that key word's list, starting one if there isn't one yet, with a box ready for you to write in.
 
 > **Tip:** The **Current Chapter Only** checkbox near the top shows just the entries from the chapter you're reading — useful once your lists start to grow.
 
-There's no limit and no wrong topic. "Everything light does." "Commands in this chapter." "Promises to believers." If you'd write it in a margin, it belongs in a list.
+Each key word has one list in each study, so if yours already has one, keep adding to it. "Everything light does." "What it means to believe." If you'd write it in a margin, it belongs in a list.
 
 ## The Flow tab
 

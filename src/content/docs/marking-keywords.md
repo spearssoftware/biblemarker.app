@@ -4,7 +4,7 @@ description: Mark a key word from start to finish — give it a color and symbol
 order: 4
 ---
 
-Marking a key word is the main thing you'll do in BibleMarker. A key word is a word you want to follow through a passage — usually one that repeats, like "light" in John 1. Once you mark it, BibleMarker colors it the same way everywhere it appears, just like going through the page with a colored pencil — except the app does the coloring for you.
+Marking a key word is the main thing you'll do in BibleMarker. A key word is a word you want to follow through a passage — usually one that repeats, like "light" in John 1. Once you mark it, BibleMarker colors it the same way all through the book, just like going through the page with a colored pencil — except the app does the coloring for you.
 
 If you just want to color a word as you read, skip down to [A quick mark while you read](#a-quick-mark-while-you-read). Otherwise, let's do a key word together, step by step.
 
@@ -31,7 +31,7 @@ If you just want to color a word as you read, skip down to [A quick mark while y
 
 7. Tap **Save**.
 
-And there it is — every place the word "light" appears is marked, all at once. You marked it one time; BibleMarker did the rest.
+And there it is — every place the word "light" appears in John is marked, all at once. (Want the whole Bible? See [Choose where a key word is marked](#choose-where-a-key-word-is-marked).) You marked it one time; BibleMarker did the rest.
 
 ![John 1 with "light" highlighted in gold with sun symbols, "Word" in blue with book symbols, and "believe" underlined in green](../../assets/docs/marking-keywords/marking-keywords-03-marked-passage.png)
 
@@ -45,7 +45,7 @@ You don't have to be in **Study** to mark a word. In **Read**, press and hold a 
 2. Leave **Just here** chosen to mark only that spot, or tap the button beside it to mark every place the word appears in this chapter.
 3. Tap a color, and the mark is made.
 
-To change or remove a mark later, tap it.
+To remove a mark later, tap it, then tap the small **×** that appears. If you marked every place in the chapter, tapping it also lets you change it. These quick marks show in **Study** too. Key words work the other way around: you make them in **Study**, and their colors and symbols show only there, so **Read** stays a clean page.
 
 ## Catch other forms of the word
 
@@ -55,7 +55,7 @@ Sometimes the same word shows up in a slightly different form — older translat
 2. In the little menu, tap **Add to a key word**.
 3. Pick which key word it belongs to — in our case, "light."
 
-Now both forms are marked the same way, everywhere they appear. If you open the key word later, you'll see the extra form listed under **Also Matches**.
+Now both forms are marked the same way. If you open the key word later, you'll see the extra form listed under **Also Matches**.
 
 ![The key word form with the Also Matches section showing "lighteth" added to "light"](../../assets/docs/marking-keywords/marking-keywords-04-add-as-match.png)
 
@@ -71,23 +71,23 @@ That marks only this one selected spot. Every other "it" in the Bible is left al
 
 > **Which button do I tap?** The little menu has three choices that sound alike, so here they are side by side:
 >
-> - **New key word** — create a brand-new key word. Every occurrence of the word gets marked automatically.
+> - **New key word** — create a brand-new key word. Every place the word appears in this book gets marked automatically.
 > - **Add to a key word** — teach an existing key word another form of the word (like "lighteth" for "light"). All of those get marked too.
 > - **Use a key word's mark** — mark just this one selected spot. Use it for pronouns like "it" or "him" that point back to your key word.
 >
-> And if you ever pick the wrong one, just tap **Cancel** — nothing happens until you save.
+> And if you ever pick the wrong one, don't worry. **New key word** does nothing until you tap **Save**, and the other two wait until you pick a key word. After that, you can still edit the key word or remove the mark.
 
 ## Edit a key word later
 
 All your key words live behind the **Key Words** button — the second of the five buttons along the bottom of the screen in Study. Tap it to see the list, then tap any key word to open it back up. Change the color, swap the symbol, add more matches — anything you set before, you can change now. Tap **Save** when you're happy.
 
-## Keep a key word to one book
+## Choose where a key word is marked
 
-Near the bottom of the key word form is a section called **Scope**. That's the app's word for "where should this key word be marked?" Out of the box it says **Matches in all books** — meaning the word is marked everywhere in the Bible.
+Near the bottom of the key word form is a section called **Scope**. That's the app's word for "where should this key word be marked?" A new key word starts with the book you're reading — John, in our example — so "light" is marked in John and the rest of your Bible stays clean.
 
-If your word only matters in the book you're studying, tap **+ Add Scope** and choose the book — for example, John. Now "light" is only marked in John, and the rest of your Bible stays clean.
+To mark it in another book as well, tap **+ Add Scope** and choose the book. To mark it everywhere in the Bible, tap **Match in All Books**.
 
-![The Scope section showing Case sensitive, Book: John, and an Add Scope button](../../assets/docs/marking-keywords/marking-keywords-05-scope.png)
+![The Scope section showing Case sensitive, Book: John, and the Add Scope and Match in All Books buttons](../../assets/docs/marking-keywords/marking-keywords-05-scope.png)
 
 > **Tip:** You can always come back and change this. Widen it to all books or narrow it to one — your marks adjust automatically.
 

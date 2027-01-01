@@ -10,7 +10,7 @@ There are three ways to do it, and this guide walks through each one.
 
 ## Save a chapter as PDF
 
-This makes a PDF of the chapter you're reading — with all your colored marks, your headings, and your notes right on the page, just the way it looks on screen.
+This makes a PDF of the chapter you're reading — with your marks, your headings, and your notes right on the page, just the way it looks on screen. To include your key words, switch to **Study** first.
 
 1. Open the chapter you want to save.
 2. Tap the **⋯** button at the top right of the screen.

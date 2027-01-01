@@ -57,10 +57,11 @@ Tap **Time**. This one collects the little phrases that tell you *when* — word
 Time expressions are usually attached to a whole verse, so the steps are a touch different:
 
 1. Tap the **verse number** at the start of the verse.
-2. Tap **Time** in the menu.
-3. The phrase appears in the Time tab with its verse.
+2. Tap **Time** in the menu. The Time tab opens.
+3. Tap **+ New Time**. The verse is already filled in.
+4. Type the phrase under **Time Expression** — "On the morrow," say — and tap **Save**. It appears in the Time tab with its verse.
 
-(You can also tap **+ New Time** in the tab to add one by hand.) Notice in John 1 how "On the morrow" appears again and again — verses 29, 35, and 43. Gathered in one list, you can suddenly see it: John is walking you through this story one day at a time.
+Notice in John 1 how "On the morrow" appears again and again — verses 29, 35, and 43. Gathered in one list, you can suddenly see it: John is walking you through this story one day at a time.
 
 ## Where to go next
 

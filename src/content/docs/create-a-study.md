@@ -45,7 +45,7 @@ Switching between studies works the same way: come back to **⋯** → **Setting
 
 ## How a study affects your key words
 
-When a study is active, the key words you create belong to that study. And if the study is tied to one book — say, John — your new key words are marked in that book, keeping the rest of your Bible clean.
+When a study is active, the key words you create belong to that study. Each new key word is marked in the book you have open when you create it — say, John — keeping the rest of your Bible clean.
 
 When no study is active, key words you create go to "All Studies" instead — a shared, general notebook. That works fine too; it's simply less organized once you have several books going.
 

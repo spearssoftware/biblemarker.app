@@ -80,7 +80,7 @@ In **Study**, a row of five buttons appears along the bottom of the screen.
 
 5. **Look Up** — like having study books on the shelf. Look up related verses and the original Hebrew and Greek words whenever you're curious.
 
-You can switch between **Read**, **Plan** and **Study** as often as you like. Your marks and notes stay put either way.
+You can switch between **Read**, **Plan** and **Study** as often as you like. Nothing is lost when you do. Key word colors and symbols show only in **Study**, so if they disappear in **Read** or **Plan**, they're waiting for you when you switch back.
 
 > **Tip:** On a computer, press **Cmd+1** (Mac) or **Ctrl+1** (Windows/Linux) for Read, and the same with **2** for Plan and **3** for Study. There are a few more on the [Keyboard Shortcuts](/docs/keyboard-shortcuts/) page.
 

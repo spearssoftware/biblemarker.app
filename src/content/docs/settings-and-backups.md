@@ -47,7 +47,7 @@ One more option for those who want it: the **ESV** is available too, using a fre
 
 Here's the most reassuring part of this whole guide: **BibleMarker is already backing up your work automatically.** You don't have to do anything — but it's worth knowing where the safety net is.
 
-Tap the **Backup & Sync** tab. It has three sections:
+Tap the **Backup & Sync** tab. These are the three sections to know:
 
 ![The Backup & Sync tab showing sign-in for sync, Save Backup and Restore, and automatic backups](../../assets/docs/settings-and-backups/settings-and-backups-03-backup.png)
 
