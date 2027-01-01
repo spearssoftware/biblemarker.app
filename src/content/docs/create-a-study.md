@@ -39,7 +39,7 @@ Each study you've created has four buttons:
 - **Set Active** — open this notebook and start working in it.
 - **Export PDF** — turn the study into a PDF you can print or share.
 - **Edit** — change the study's name or its book.
-- **Delete** — remove the study and everything in it: its key words, lists, headings, and the rest. This can't be undone, so the app asks you to confirm first.
+- **Delete** — remove the study and everything in it: its key words, lists, headings, and the rest. Your verse notes stay. Deleting can't be undone, so the app asks you to confirm first.
 
 Switching between studies works the same way: come back to **⋯** → **Settings** → **Studies** and tap **Set Active** on a different one. Nothing is lost when you switch — each notebook keeps its own contents, waiting for you to come back.
 
