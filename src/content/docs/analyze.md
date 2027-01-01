@@ -31,11 +31,11 @@ The **Overview** tab widens the lens from one chapter to the whole book: your ch
 
 ## Timeline — events in order
 
-Remember the dates you added to people, and the time expressions you gathered in the [Observe panel](/docs/people-places-time/)? The **Timeline** tab lays them out in order, so you can see when things happened and how they relate.
+Remember the dates you added to people, and the time expressions you gave a year in the [Observe panel](/docs/people-places-time/)? The **Timeline** tab lays them out in order, so you can see when things happened and how they relate.
 
 ## Places — where it all happened
 
-The **Places** tab gathers every place you've recorded across the book into one view — the whole journey in one place, instead of scattered across chapters.
+The **Places** tab puts the chapter you're reading on a map, with the places you've recorded listed first. Untick **Current Chapter Only** to gather every place you've recorded into one view — the whole journey in one place, instead of scattered across chapters.
 
 ## Themes — your key words from above
 

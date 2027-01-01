@@ -46,7 +46,7 @@ G3056 is *lógos* (λόγος) — the word behind "Word" in "In the beginning w
 
 ## See a whole verse in Hebrew or Greek
 
-If you don't have a Strong's number — you just want to know what's behind a verse — the **Hebrew/Greek** tab works the other way around. Pick a verse, and the app lays out the original words one by one, each with its Strong's number. Tap any word to see what it means and how it's pronounced.
+If you don't have a Strong's number — you just want to know what's behind a verse — the **Hebrew/Greek** tab works the other way around. Pick a verse, and the app lists its English words one by one, each with the Strong's number of the word behind it. Tap any of them to see the original Hebrew or Greek word, what it means, and how it's pronounced. (This works in translations that carry Strong's numbers, such as the ASV and NASB.)
 
 It's a gentle way to peek at the original languages without knowing a letter of Hebrew or Greek. No typing, no numbers to look up — just tap a verse and browse.
 

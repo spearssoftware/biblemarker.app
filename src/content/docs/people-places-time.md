@@ -34,7 +34,7 @@ You can also add someone by hand: in the People tab, tap the **+ New Person** bu
 
 Each person's entries are grouped by chapter, and every entry shows the verse text with the name highlighted — so you can see them at a glance, in context. For people like Jesus, you can even record dates (5 BC — 30 AD), which come in handy later on the timeline.
 
-> **Tip:** See the **Current Chapter Only** checkbox near the top? Tick it to show only the entries from the chapter you're reading. Untick it to see the whole book at once.
+> **Tip:** See the **Current Chapter Only** checkbox near the top? Tick it to show only the entries from the chapter you're reading. Untick it to see everything you've recorded, in every chapter and book.
 
 ## The Places tab
 
@@ -59,7 +59,7 @@ Time expressions are usually attached to a whole verse, so the steps are a touch
 1. Tap the **verse number** at the start of the verse.
 2. Tap **Time** in the menu. The Time tab opens.
 3. Tap **+ New Time**. The verse is already filled in.
-4. Type the phrase under **Time Expression** — "On the morrow," say — and tap **Save**. It appears in the Time tab with its verse.
+4. Type the phrase under **Time Expression** — "On the morrow," say — and tap **Save**. It appears in the Time tab with its verse. If you know the year, add it too: entries with a year also show on the [Analyze](/docs/analyze/) panel's timeline.
 
 Notice in John 1 how "On the morrow" appears again and again — verses 29, 35, and 43. Gathered in one list, you can suddenly see it: John is walking you through this story one day at a time.
 

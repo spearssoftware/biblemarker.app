@@ -39,7 +39,7 @@ Each study you've created has four buttons:
 - **Set Active** — open this notebook and start working in it.
 - **Export PDF** — turn the study into a PDF you can print or share.
 - **Edit** — change the study's name or its book.
-- **Delete** — remove the study. The app will ask you to confirm first, so you won't lose anything by accident.
+- **Delete** — remove the study and everything in it: its key words, lists, headings, and the rest. This can't be undone, so the app asks you to confirm first.
 
 Switching between studies works the same way: come back to **⋯** → **Settings** → **Studies** and tap **Set Active** on a different one. Nothing is lost when you switch — each notebook keeps its own contents, waiting for you to come back.
 
@@ -49,7 +49,7 @@ When a study is active, the key words you create belong to that study. Each new 
 
 When no study is active, key words you create go to "All Studies" instead — a shared, general notebook. That works fine too; it's simply less organized once you have several books going.
 
-> **Tip:** If you open a key word and the form mentions "All Studies," that's just BibleMarker telling you no study notebook is currently open.
+> **Tip:** If you open a key word and the form says "All Studies," that key word is shared: it shows up whichever study you have open.
 
 ## Where to go next
 

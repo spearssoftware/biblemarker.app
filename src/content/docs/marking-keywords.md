@@ -45,7 +45,7 @@ You don't have to be in **Study** to mark a word. In **Read**, press and hold a 
 2. Leave **Just here** chosen to mark only that spot, or tap the button beside it to mark every place the word appears in this chapter.
 3. Tap a color, and the mark is made.
 
-To remove a mark later, tap it, then tap the small **×** that appears. If you marked every place in the chapter, tapping it also lets you change it. These quick marks show in **Study** too. Key words work the other way around: you make them in **Study**, and their colors and symbols show only there, so **Read** stays a clean page.
+To remove a mark later, tap it, then tap the small **×** that appears. If you marked every place in the chapter, the **×** clears just that one spot, and tapping the word also opens the mark so you can change it. Marks for the whole chapter show in **Study** too. A **Just here** mark shows in **Study** only while no study is active. Key words work the other way around: you make them in **Study**, and their colors and symbols show only there, so **Read** stays a clean page.
 
 ## Catch other forms of the word
 

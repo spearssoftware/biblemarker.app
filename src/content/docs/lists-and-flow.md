@@ -55,7 +55,7 @@ Here's the idea:
 
 1. As you read, when you hit a conclusion word like "therefore," mark it in the text with the **→** symbol — a little arrow that says *this points somewhere*. (Symbols are part of marking key words; see [Marking Key Words](/docs/marking-keywords/) if you haven't done that yet.)
 2. Then open the **Flow** tab and tap **Create Your First Conclusion** (or **+ New Conclusion**, once you have a few).
-3. Write out the conclusion in your own words — what the "therefore" is there for.
+3. Under **Conclusion Term**, type the word itself, like "therefore." Under **Notes**, write out the conclusion in your own words — what the "therefore" is there for. Then tap **Save**.
 
 Think of it as the arrows you'd draw in a paper Bible's margin, connecting a truth to what it leads to — except here, your notes about each arrow are kept together in one place.
 
