@@ -6,7 +6,7 @@ order: 7
 
 If you've ever studied with a notebook open beside your Bible, you know the habit: as you read, you keep a running list in the margin — every name Jesus is called, everything a passage says about love. BibleMarker's **Lists** tab is that margin, and it never runs out of room. And when the text draws a conclusion — a "therefore," a "so that" — the **Flow** tab gives you a place to write down where the argument is going.
 
-Both live in the **Observe** panel. In **Study**, tap **Observe** (🔍), the third of the five buttons along the bottom of the screen. **Lists** is the first tab in the row across the top; **Flow** is the last.
+Both live in the **Observe** panel. In **Study**, tap **Observe**, the third of the five buttons along the bottom of the screen. **Lists** is the first tab in the row across the top; **Flow** is the last.
 
 > **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read** or **Plan**, tap it and choose **Study**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 
@@ -27,11 +27,11 @@ Tap a list to open it, and you'll see every entry with its verse — the noted p
 The natural way to build a list is straight from the text, as you read:
 
 1. On the page, drag your finger across the phrase you want to keep — "the Lamb of God," for example.
-2. A little menu appears. Tap **Observe**.
+2. A little menu appears. Under **Record**, tap **Observation**.
 3. Choose the list it belongs to — or create a new one right there, with a name like "Names of Jesus in John 1."
 4. The phrase and its verse are added to the list. Keep reading; when you spot the next one, do it again.
 
-You can also tap the **verse number** at the start of a verse and choose **Add Observation** — handy when the whole verse belongs on the list. And from the Lists tab itself, the **+ New List** button starts an empty list you can fill as you go.
+You can also tap the **verse number** at the start of a verse and choose **Observation** — handy when the whole verse belongs on the list. And from the Lists tab itself, the **+ New List** button starts an empty list you can fill as you go.
 
 > **Tip:** The **Current Chapter Only** checkbox near the top shows just the entries from the chapter you're reading — useful once your lists start to grow.
 
@@ -41,7 +41,7 @@ There's no limit and no wrong topic. "Everything light does." "Commands in this 
 
 Now for the last tab in the row: **Flow**. This one is about the *logic* of a passage — the moments where the writer stops describing and starts concluding. Watch for little words like **therefore**, **so that**, **for this reason**. Whenever you see one, it's worth pausing to ask: *what came before, and what follows from it?*
 
-The first time you open Flow, it will be empty, with a friendly nudge: "No conclusions recorded yet. Record conclusion terms and logical flow you observe in the text. Use the → symbol to mark conclusion terms, then add details here."
+The first time you open Flow, it will be empty, with a friendly nudge: "No conclusions recorded yet. Record conclusion terms and logical flow you observe in the text. Use the arrow symbol to mark conclusion terms, then add details here."
 
 ![The Flow tab's empty state with the Create Your First Conclusion button](../../assets/docs/lists-and-flow/lists-and-flow-03-flow.png)
 

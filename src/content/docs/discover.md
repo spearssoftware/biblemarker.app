@@ -11,11 +11,11 @@ Have you ever read a chapter and wondered where it happened, or who all these pe
 ## Open and close it
 
 - **In Read:** pull up the small handle at the bottom edge of the page, or just tap it. On a wide screen, such as a computer, the handle is at the right edge.
-- **In Study:** tap **Discover** (🧭), the first of the five buttons along the bottom.
+- **In Study:** tap **Discover**, the first of the five buttons along the bottom.
 
 The page stays open beside it, so you can read and look at the same time. To give one side more room, drag the bar between them. To close Discover, tap the **×** at its top right. In Read, you can also tap the bar.
 
-![The Discover panel open below John 1, with commentary on verses 1 to 5 and a list of who's here](../../assets/docs/discover/discover-01-panel.png)
+![The Discover panel open below John 1, with a short introduction to John and a map of the places in the chapter](../../assets/docs/discover/discover-01-panel.png)
 
 ## What you'll find
 
@@ -34,11 +34,11 @@ A couple of parts have a switch, such as **Show them in the text**. Turn it on a
 
 ## Look at one verse
 
-Curious about a single verse? Tap the number at its start, then tap **Cross-References** to see related verses, or **Hebrew/Greek** to see the original words.
+Curious about a single verse? Tap the number at its start, then tap **Cross-references** to see related verses, or **Hebrew/Greek** to see the original words.
 
 > **Tip:** If you've turned verse numbers off in **Text options**, turn them back on to use this menu.
 
 ## Where to go next
 
 - [Reading Plans](/docs/reading-plans/) — read a little each day, with Discover close by.
-- [Study Tools](/docs/study-tools/) — look up anyone, any place, or any original word.
+- [Look Up](/docs/study-tools/) — look up anyone, any place, or any original word.

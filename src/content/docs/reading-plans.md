@@ -10,14 +10,14 @@ A reading plan splits up a big read into small daily pieces, like the schedule t
 
 1. Tap **Read** at the top of the screen and choose **Plan**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 2. Tap one of the suggested plans, or tap **Choose my own**.
-3. Under **What to read**, choose **Whole Bible**, **Old Testament**, **New Testament**, or **One book**. If you choose one book, pick which one.
+3. Under **What to read**, choose **Whole Bible**, **Old Testament**, **New Testament**, or **One book**. If you choose one book, pick which one. For the whole Bible, you can also choose the **Order**: **Book by book**, or **Chronological** to read events in the order they happened.
 4. Under **How many days**, tap one of the suggestions or type your own number. Just below, you'll see about how many chapters a day that means.
 
    ![The new plan form set to the Gospel of John in 7 days, about 3 chapters a day](../../assets/docs/reading-plans/reading-plans-01-new-plan.png)
 
 5. Tap **Start plan**. Today is day 1.
 
-> **Tip:** Not sure how long to take? Fewer chapters a day is easier to keep up. The Gospel of John in 14 days is a gentle first plan.
+> **Tip:** Not sure how long to take? Fewer chapters a day is easier to keep up. The Gospel of John in 21 days, one chapter a day, is a gentle first plan.
 
 ## Read each day
 

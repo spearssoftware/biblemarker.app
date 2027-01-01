@@ -23,7 +23,7 @@ export const docsNav: DocsNavGroup[] = [
       { label: 'People, Places & Time', slug: 'people-places-time' },
       { label: 'Lists & Flow', slug: 'lists-and-flow' },
       { label: 'The Analyze Tab', slug: 'analyze' },
-      { label: 'Study Tools', slug: 'study-tools' },
+      { label: 'Look Up', slug: 'study-tools' },
       { label: 'Export & Share (PDF)', slug: 'export-and-share' },
       { label: 'Accounts & Sync', slug: 'accounts-sync' },
       { label: 'Settings & Backups', slug: 'settings-and-backups' },

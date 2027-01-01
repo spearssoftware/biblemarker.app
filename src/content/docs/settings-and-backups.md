@@ -22,11 +22,11 @@ Everything for easier reading is in **Text options**. Tap the **⋯** button at 
 
 ## Open Settings
 
-For everything else, tap **⋯**, then **Settings**. Across the top you'll see tabs: **Appearance** 🎨, **Bible** 📖, **Backup & Sync** 💾, and **Help** ❓. In **Study** there's one more, **Studies** 📝, covered in [Create a Study](/docs/create-a-study/).
+For everything else, tap **⋯**, then **Settings**. Across the top you'll see tabs: **Appearance**, **Bible**, **Backup & Sync**, and **Help**. In **Study** there's one more, **Studies**, covered in [Create a Study](/docs/create-a-study/).
 
 The **Appearance** tab has the light and dark **Theme** again, plus a high-contrast choice that makes everything stand out more. In **Study** it also has options for the little symbols on your marked words — where they sit, how big they are, and how strongly they show.
 
-![The Appearance tab in Study, showing Symbol Position and Multi-Word Keyword Marking](../../assets/docs/settings-and-backups/settings-and-backups-01-appearance.png)
+![The Appearance tab in Study, showing Symbol Position, Marking Phrases, Symbol Visibility, and Symbol Size](../../assets/docs/settings-and-backups/settings-and-backups-01-appearance.png)
 
 ## Bible translations
 
@@ -49,11 +49,11 @@ Here's the most reassuring part of this whole guide: **BibleMarker is already ba
 
 Tap the **Backup & Sync** tab. It has three sections:
 
-![The Backup & Sync tab showing Enable auto-backup, the backup interval, and Backup Statistics](../../assets/docs/settings-and-backups/settings-and-backups-03-backup.png)
+![The Backup & Sync tab showing sign-in for sync, Save Backup and Restore, and automatic backups](../../assets/docs/settings-and-backups/settings-and-backups-03-backup.png)
 
 **Automatic backups.** The **Enable auto-backup** checkbox is on by default, and the app quietly saves a snapshot of your work every 5 minutes (**Backup Interval**), keeping the 10 most recent (**Maximum Backups to Keep**). You can change both numbers, but the settings out of the box serve most people well. Below that, **Backup Statistics** and a list show every stored backup, each with its own **Restore** button — like a filing cabinet of dated copies you can reach back into. There's also a **Create Backup Now** button if you'd like a snapshot this very moment, perhaps right before trying something new.
 
-**Save a backup file.** For extra peace of mind, tap **Export Data Backup (JSON)** — JSON is just the name of the file format — to save a single file containing everything — your marks, notes, and studies — anywhere you like: a folder on your computer, a thumb drive, an email to yourself. To bring it back (or move to a new device), tap **Restore from Backup** and choose that file.
+**Save a backup file.** For extra peace of mind, tap **Save Backup** to save a single file containing everything — your marks, notes, and studies — anywhere you like: a folder on your computer, a thumb drive, an email to yourself. To bring it back (or move to a new device), tap **Restore** beside it and choose that file.
 
 **Sync across devices.** If you use BibleMarker on more than one device — say, an iPad and a computer — sync keeps them all showing the same work. It uses a simple sign-in with your email and an 8-digit code; the [Accounts & Sync](/docs/accounts-sync/) guide walks through it step by step.
 

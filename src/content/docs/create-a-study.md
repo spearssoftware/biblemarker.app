@@ -16,13 +16,13 @@ A study can also be tied to a single book of the Bible, so your John notebook st
 
 1. Tap the **⋯** button at the top right of the screen, then tap **Settings**.
 2. Tap **Studies**. (This tab only appears in Study.)
-3. Tap **Create New Study**.
+3. Find **Create New Study** at the top.
 4. Give it a name — something like "Gospel of John."
 5. Choose a book, if you'd like. The book picker starts on **All books**, which means the study isn't tied to any one book. To keep this notebook about one book, pick it here — for example, John.
 
    ![The Create New Study form with the name Gospel of John typed in and the book picker still set to All books](../../assets/docs/create-a-study/create-a-study-02-new-study-form.png)
 
-6. Save it, and your new study appears in the list.
+6. Tap **Create Study**, and your new study appears in the list.
 
 > **Tip:** Not sure which book to pick? Leave it on **All books**. You can always change it later by tapping **Edit** next to the study.
 

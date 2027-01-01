@@ -12,7 +12,7 @@ Good Bible study starts with simple questions: *Who is here? Where are they? Whe
 
 > **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read** or **Plan**, tap it and choose **Study**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 
-Tap **Observe** (🔍) — the third of the five buttons along the bottom of the screen. A panel opens with a row of tabs across the top: **Lists**, **People**, **Places**, **Time**, and **Flow**. This guide covers the middle three. (Lists and Flow have [their own guide](/docs/lists-and-flow/).)
+Tap **Observe** — the third of the five buttons along the bottom of the screen. A panel opens with a row of tabs across the top: **Lists**, **People**, **Places**, **Time**, and **Flow**. This guide covers the middle three. (Lists and Flow have [their own guide](/docs/lists-and-flow/).)
 
 > **Tip:** On a computer, pressing the number **2** while you're in Study opens the Observe panel straight away.
 
@@ -22,12 +22,12 @@ Each of these three tabs works the same way, so once you've learned one, you've 
 
 Tap **People**. This is your list of everyone who appears in the text — like a cast of characters you're building as you read.
 
-![The People tab showing Jesus, John the Baptist, and Moses, with verses grouped by chapter](../../assets/docs/people-places-time/people-places-time-01-people.png)
+![The People tab with Jesus and John the Baptist opened to show their verses](../../assets/docs/people-places-time/people-places-time-01-people.png)
 
 To add a person straight from the text:
 
 1. On the page, drag your finger across the person's name — "John the Baptist," for example.
-2. A little menu appears. Tap **Add Person**.
+2. A little menu appears. Under **Record**, tap **Person**.
 3. That's it. The person now appears in the People tab, along with the verse you found them in.
 
 You can also add someone by hand: in the People tab, tap the **+ New Person** button. This is handy for a person the text only hints at, or one you want to note before you've selected anything.
@@ -43,7 +43,7 @@ Tap **Places**. Same idea, but for geography — everywhere the passage takes yo
 ![The Places tab expanded, showing Bethany beyond the Jordan with its John 1:28 verse, and Galilee](../../assets/docs/people-places-time/people-places-time-02-places.png)
 
 1. Drag across a place name in the text — "Bethany beyond the Jordan," say.
-2. Tap **Add Place** in the menu.
+2. Tap **Place** in the menu.
 3. The place appears in the Places tab with its verse — John 1:28, "Where John was baptizing."
 
 Or tap **+ New Place** in the tab to add one by hand. As you keep reading and adding, you'll watch the journey take shape — from Bethany beyond the Jordan to Galilee and onward.
@@ -57,7 +57,7 @@ Tap **Time**. This one collects the little phrases that tell you *when* — word
 Time expressions are usually attached to a whole verse, so the steps are a touch different:
 
 1. Tap the **verse number** at the start of the verse.
-2. Tap **Add Time Expression** in the menu.
+2. Tap **Time** in the menu.
 3. The phrase appears in the Time tab with its verse.
 
 (You can also tap **+ New Time** in the tab to add one by hand.) Notice in John 1 how "On the morrow" appears again and again — verses 29, 35, and 43. Gathered in one list, you can suddenly see it: John is walking you through this story one day at a time.

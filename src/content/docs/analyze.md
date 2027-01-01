@@ -8,7 +8,7 @@ After a while of marking and note-taking, your chapters start to fill up with co
 
 > **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read** or **Plan**, tap it and choose **Study**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 
-Tap **Analyze** (📊) — the fourth of the five buttons along the bottom of the screen. A row of tabs appears across the top: **Chapter**, **Overview**, **Timeline**, **Places**, **Themes**, **Interpret**, and **Apply**. Let's take a short walk through each one.
+Tap **Analyze** — the fourth of the five buttons along the bottom of the screen. A row of tabs appears across the top: **Chapter**, **Overview**, **Timeline**, **Places**, **Themes**, **Interpret**, and **Apply**. Let's take a short walk through each one.
 
 > **Tip:** On a computer, pressing the number **3** while you're in Study opens the Analyze panel straight away.
 
@@ -16,12 +16,12 @@ Tap **Analyze** (📊) — the fourth of the five buttons along the bottom of th
 
 The **Chapter** tab is a summary card for the chapter you're reading. In one glance you can see:
 
-- The **Chapter Title** you've given it — like writing a heading at the top of a notebook page. Tap **Edit** to change it.
-- The **Chapter Theme** — the one big idea, added with **Add Theme**.
-- Your **Section Headings** — the smaller headings you've placed through the chapter.
-- Your **Key Words**, each with a count of how many times it appears in this chapter.
+- The **Title** you've given it — like writing a heading at the top of a notebook page. Tap **Edit** to change it.
+- The **Theme** — the one big idea, added with **Add theme**.
+- Your **Headings** — the smaller headings you've placed through the chapter.
+- Your **Key words**, each with a count of how many times it appears in this chapter.
 
-![The Chapter tab showing the title "The Word Became Flesh", section headings, and key words with counts — light 8, Word 4, believe 2](../../assets/docs/analyze/analyze-01-chapter.png)
+![The Chapter tab showing the title "The Word Became Flesh", headings, and key words with counts — light 8, Word 4, believe 2](../../assets/docs/analyze/analyze-01-chapter.png)
 
 Those counts are worth a look on their own. In John 1, "light" appears 8 times — the text is telling you what it cares about, and the numbers make it plain.
 

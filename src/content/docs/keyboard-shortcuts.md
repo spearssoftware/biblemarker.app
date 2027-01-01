@@ -17,7 +17,7 @@ If you use BibleMarker on a computer — Mac, Windows, or Linux — a few keys c
 | **1** | Open **Key Words** (in Study) |
 | **2** | Open **Observe** (in Study) |
 | **3** | Open **Analyze** (in Study) |
-| **4** | Open **Study Tools** (in Study) |
+| **4** | Open **Look Up** (in Study) |
 | **Esc** | Close whatever panel or window is open |
 
 A couple of notes:
