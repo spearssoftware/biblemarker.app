@@ -1,25 +1,27 @@
 ---
 title: The Analyze Tab
 description: Step back from your marked pages and see the whole book at once — then write down what it means and what to do about it.
-order: 7
+order: 8
 ---
 
 After a while of marking and note-taking, your chapters start to fill up with color — just like a well-loved paper Bible. The **Analyze** panel is where you step back from the page and look at the whole book from above: every mark, every theme, every place and date, gathered into one view. It's also where the study turns personal, with room to write what the passage *means* and what you'll *do* about it.
 
-Tap **Analyze** (📊) — the third of the five buttons along the bottom of the screen. A row of tabs appears across the top: **Chapter**, **Overview**, **Timeline**, **Places**, **Themes**, **Interpret**, and **Apply**. Let's take a short walk through each one.
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read** or **Plan**, tap it and choose **Study**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 
-> **Tip:** On a computer, pressing the number **3** opens the Analyze panel straight away.
+Tap **Analyze** — the fourth of the five buttons along the bottom of the screen. A row of tabs appears across the top: **Chapter**, **Overview**, **Timeline**, **Places**, **Themes**, **Interpret**, and **Apply**. Let's take a short walk through each one.
+
+> **Tip:** On a computer, pressing the number **3** while you're in Study opens the Analyze panel straight away.
 
 ## Chapter — this chapter at a glance
 
 The **Chapter** tab is a summary card for the chapter you're reading. In one glance you can see:
 
-- The **Chapter Title** you've given it — like writing a heading at the top of a notebook page. Tap **Edit** to change it.
-- The **Chapter Theme** — the one big idea, added with **Add Theme**.
-- Your **Section Headings** — the smaller headings you've placed through the chapter.
-- Your **Key Words**, each with a count of how many times it appears in this chapter.
+- The **Title** you've given it — like writing a heading at the top of a notebook page. Tap **Edit** to change it.
+- The **Theme** — the one big idea, added with **Add theme**.
+- Your **Headings** — the smaller headings you've placed through the chapter.
+- Your **Key words**, each with a count of how many times it appears in this chapter.
 
-![The Chapter tab showing the title "The Word Became Flesh", section headings, and key words with counts — light 8, Word 4, believe 2](../../assets/docs/analyze/analyze-01-chapter.png)
+![The Chapter tab showing the title "The Word Became Flesh", headings, and key words with counts — light 8, Word 4, believe 2](../../assets/docs/analyze/analyze-01-chapter.png)
 
 Those counts are worth a look on their own. In John 1, "light" appears 8 times — the text is telling you what it cares about, and the numbers make it plain.
 
@@ -29,11 +31,11 @@ The **Overview** tab widens the lens from one chapter to the whole book: your ch
 
 ## Timeline — events in order
 
-Remember the dates you added to people, and the time expressions you gathered in the [Observe panel](/docs/people-places-time/)? The **Timeline** tab lays them out in order, so you can see when things happened and how they relate.
+Remember the dates you added to people, and the time expressions you gave a year in the [Observe panel](/docs/people-places-time/)? The **Timeline** tab lays them out in order, so you can see when things happened and how they relate.
 
 ## Places — where it all happened
 
-The **Places** tab gathers every place you've recorded across the book into one view — the whole journey in one place, instead of scattered across chapters.
+The **Places** tab puts the chapter you're reading on a map, with the places you've recorded listed first. Untick **Current Chapter Only** to gather every place you've recorded into one view — the whole journey in one place, instead of scattered across chapters.
 
 ## Themes — your key words from above
 

@@ -1,20 +1,22 @@
 ---
-title: Study Tools
+title: Look Up
 description: Your study books on the shelf — look up people, original Hebrew and Greek words, and related verses, all built in.
-order: 8
+order: 9
 ---
 
-If you've ever kept a shelf of study books next to your Bible — a concordance, a Bible dictionary, a book of cross-references — this guide is for you. **Study Tools** is that whole shelf, built right into the app. Everything here works offline, and nothing you do in this panel changes your marks or notes. You're just looking things up, the same as pulling a book off the shelf.
+If you've ever kept a shelf of study books next to your Bible — a concordance, a Bible dictionary, a book of cross-references — this guide is for you. **Look Up** is that whole shelf, built right into the app. Everything here works offline, and nothing you do in this panel changes your marks or notes. You're just looking things up, the same as pulling a book off the shelf.
 
-To open it, tap **Study Tools** (📖) — the fourth of the five buttons along the bottom of the screen. Across the top of the panel you'll see a row of tabs: **Chapter**, **Search**, **Strong's**, **Hebrew/Greek**, and **Cross-Refs**. We'll walk through them one at a time.
+> **First:** This guide uses **Study**, the mode with the full set of tools. If the button at the top of your screen says **Read** or **Plan**, tap it and choose **Study**. (On a wide screen, **Read**, **Plan** and **Study** sit side by side at the top.)
 
-> **Tip:** On a computer, pressing the number key **4** opens Study Tools instantly.
+To open it, tap **Look Up** — the last of the five buttons along the bottom of the screen. Across the top of the panel you'll see a row of tabs: **Chapter**, **Search**, **Strong's**, **Hebrew/Greek**, and **Cross-Refs**. We'll walk through them one at a time.
+
+> **Tip:** On a computer, pressing the number key **4** while you're in Study opens Look Up instantly.
 
 ## Who's in this chapter
 
 The first tab, **Chapter**, answers a simple question: who and what appears in the chapter you're reading right now? The app checks its built-in reference library and lists them for you — no typing needed.
 
-![The Study Tools panel on the Chapter tab, listing the 13 people mentioned in John 1](../../assets/docs/study-tools/study-tools-01-panel.png)
+![The Look Up panel on the Chapter tab, listing the 13 people mentioned in John 1](../../assets/docs/study-tools/study-tools-01-panel.png)
 
 For example, open John 1 and the **People** list shows 13 names — Andrew, Elijah, God, Holy Spirit, Isaiah, Jesus, and more. Tap any name to read a short description of who they are. It's like having a Bible dictionary that already turned to the right page for you.
 
@@ -44,7 +46,7 @@ G3056 is *lógos* (λόγος) — the word behind "Word" in "In the beginning w
 
 ## See a whole verse in Hebrew or Greek
 
-If you don't have a Strong's number — you just want to know what's behind a verse — the **Hebrew/Greek** tab works the other way around. Pick a verse, and the app lays out the original words one by one, each with its Strong's number. Tap any word to see what it means and how it's pronounced.
+If you don't have a Strong's number — you just want to know what's behind a verse — the **Hebrew/Greek** tab works the other way around. Pick a verse, and the app lists its English words one by one, each with the Strong's number of the word behind it. Tap any of them to see the original Hebrew or Greek word, what it means, and how it's pronounced. (This works in translations that carry Strong's numbers, such as the ASV and NASB.)
 
 It's a gentle way to peek at the original languages without knowing a letter of Hebrew or Greek. No typing, no numbers to look up — just tap a verse and browse.
 
@@ -59,17 +61,19 @@ Scripture explains scripture — one verse often echoes another written centurie
 
 Tap verse **1** in John 1, for example, and you'll see related verses grouped by book — Genesis 1:1, Revelation 19:13, Colossians 1:17, 1 John 1:1–2, and more. It's the margin-notes column from a study Bible, without the tiny print.
 
+> **Tip:** You can get to these from **Read** too. Tap the number at the start of a verse, then **Cross-references** or **Hebrew/Greek**.
+
 ## Search everything
 
 There's one more search, and this one lives at the top of the screen rather than in the panel: the magnifying glass at the top left. While the panel's **Search** tab looks things up in the reference library, this one searches the Bible text and your own work. Tap it (or press **Cmd+F** on a Mac, **Ctrl+F** on Windows or Linux) and type anything.
 
-![The Search dialog with "Light" typed in, showing filter chips and results including a keyword card and Bible verses](../../assets/docs/study-tools/study-tools-04-search.png)
+![The Search dialog with "Light" typed in, showing filter chips and results including a key word and Bible verses](../../assets/docs/study-tools/study-tools-04-search.png)
 
-Search looks through everything at once — the Bible text, your key words, your headings, your notes, and your studies. Results show your matching keyword cards and verses with your search term highlighted, so it's easy to spot.
+Search looks through everything at once — the Bible text, your key words, your headings, your notes, and your studies. Results show your matching key words and verses with your search term highlighted, so it's easy to spot.
 
 A few things that make it especially handy:
 
-- **Filter chips.** Below the search box you'll see chips labeled **All**, **Bible**, **Keywords**, **Headings**, **Notes**, and **Study**. Tap one to narrow the results to just that kind of thing. There's also a chip to limit results to the chapter you're reading.
+- **Filter chips.** Below the search box you'll see chips labeled **All**, **Bible**, **Key words**, **Headings**, **Notes**, and **Study**. Tap one to narrow the results to just that kind of thing. There's also a chip to limit results to the chapter you're reading.
 - **Jump to a verse.** Type a reference like "John 3:16" and the app takes you straight there — often faster than the book-and-chapter picker.
 
 > **Don't worry:** Searching never changes anything. Look up as much as you like — your marks and notes stay exactly as you left them.
