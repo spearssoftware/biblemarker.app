@@ -5,9 +5,9 @@ import Footer from '../components/Footer.astro';
 ---
 
 <Landing
-  title="BibleMarker 4.0 - Inductive Bible Study App"
-  description="BibleMarker 4.0 brings inductive Bible study together with Gnosis, a curated biblical knowledge graph for people, places, events, cross-references, original-language tools, and more."
-  ogImage="/images/screenshot-mark-scripture.png"
+  title="BibleMarker 4.0 - Bible Reading, Reading Plans and Study"
+  description="BibleMarker is a free Bible app with three modes: Read for a simple page, Plan for a daily reading plan, and Study for marking key words and digging deeper."
+  ogImage="/images/screenshot-read.png"
 >
   <Nav />
 
@@ -15,19 +15,72 @@ import Footer from '../components/Footer.astro';
     <div class="container hero-inner">
       <div class="hero-copy">
         <p class="eyebrow">BibleMarker 4.0 is here</p>
-        <h1>Mark Scripture. Observe deeply. See the connections.</h1>
-        <p class="lead">Inductive Bible study built around observation, interpretation, and application — now powered by Gnosis, a curated biblical knowledge graph with places, people, events, cross-references, and original-language references.</p>
+        <h1>Read. Plan. Study.</h1>
+        <p class="lead">One Bible app, three ways to use it. Keep the page simple when you just want to read, follow a reading plan a little each day, or open the full set of inductive study tools when you want to dig deeper.</p>
         <div class="hero-actions">
           <a href="#downloads" class="hero-btn">Download 4.0</a>
-          <a href="#gnosis" class="hero-link">Explore Gnosis</a>
+          <a href="#modes" class="hero-link">See how it works</a>
         </div>
         <p class="platforms">iOS &bull; Android &bull; macOS &bull; Windows &bull; Linux</p>
       </div>
       <div class="hero-shot" aria-hidden="true">
         <div class="device-frame hero-device">
-          <img src="/images/screenshot-mark-scripture.png" alt="" />
+          <img src="/images/screenshot-read.png" alt="" />
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="feature alt-bg" id="modes">
+    <div class="container feature-grid">
+      <div class="feature-text">
+        <p class="section-kicker">Read</p>
+        <h2>Just you and the text</h2>
+        <p>Read keeps the page simple, with very little on the screen besides the chapter. Highlight a word or add a note as you go, compare up to three translations side by side, and pick up where you left off next time.</p>
+      </div>
+      <div class="feature-img portrait-img">
+        <div class="device-frame">
+          <img src="/images/screenshot-read.png" alt="John 1 in Read mode, with a note under verse 14" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature">
+    <div class="container feature-grid reverse">
+      <div class="feature-text">
+        <p class="section-kicker">Plan</p>
+        <h2>Read a little each day</h2>
+        <p>Finish the whole Bible, a testament, or a single book in the number of days you choose, or read the Bible in chronological order. Each day’s chapters are waiting for you in Plan. Miss a day? Shift your dates and carry on, with nothing skipped.</p>
+      </div>
+      <div class="feature-img portrait-img">
+        <div class="device-frame">
+          <img src="/images/screenshot-plan.png" alt="Plan mode showing day 3 of a chronological Bible plan, with Genesis 7 to 10 to read" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature alt-bg">
+    <div class="container feature-grid">
+      <div class="feature-text">
+        <p class="section-kicker">Discover</p>
+        <h2>Learn about the chapter as you read</h2>
+        <p>Open Discover beside the text to see where and when a chapter takes place, who is in it, and which passages to read alongside it. Matthew Henry’s Concise Commentary follows along as you scroll.</p>
+      </div>
+      <div class="feature-img portrait-img">
+        <div class="device-frame">
+          <img src="/images/screenshot-discover.png" alt="The Discover panel open below John 1, with an introduction to John and a map" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="study-intro">
+    <div class="container">
+      <p class="section-kicker">Study</p>
+      <h2>When you want to dig deeper</h2>
+      <p>Switch to Study for the full inductive toolset: observe what the text says, work out what it means, and apply it.</p>
     </div>
   </section>
 
@@ -297,6 +350,26 @@ import Footer from '../components/Footer.astro';
 
   .feature-text p:not(.section-kicker),
   .gnosis-copy p:not(.section-kicker) {
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    font-size: 1.05rem;
+  }
+
+  .study-intro {
+    padding: 5rem 0 3rem;
+    text-align: center;
+  }
+
+  .study-intro h2 {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    line-height: 1.12;
+    margin-bottom: 1rem;
+    letter-spacing: -0.03em;
+  }
+
+  .study-intro p:not(.section-kicker) {
+    max-width: 620px;
+    margin: 0 auto;
     color: var(--color-text-muted);
     line-height: 1.8;
     font-size: 1.05rem;
